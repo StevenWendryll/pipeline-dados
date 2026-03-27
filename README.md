@@ -177,7 +177,7 @@ python scripts/pipeline.py
 
 Steven Wendryll
 📍 Espírito Santo - Brasil
-🔗 LinkedIn: [https://www.linkedin.com/](https://www.linkedin.com/)
+🔗 LinkedIn: [https://www.linkedin.com/](https://www.linkedin.com/in/steven-wendryll/)
 💻 GitHub: [https://github.com/](https://github.com/)
 
 ---
